@@ -1,0 +1,30 @@
+[
+    {
+        "name": "rahul",
+        "age": 20,
+        "city": "bhopal",
+        "course": "AIML",
+        "marks": 85
+    },
+    {
+        "name": "priya",
+        "age": 21,
+        "city": "indore",
+        "course": "CSE",
+        "marks": 65
+    },
+    {
+        "name": "rohan",
+        "age": 19,
+        "city": "delhi",
+        "course": "IT",
+        "marks": 75
+    },
+    {
+        "name": "sneha",
+        "age": 22,
+        "city": "mumbai",
+        "course": "ECE",
+        "marks": 90
+    }
+]
